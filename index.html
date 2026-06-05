@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Login — Sayfullo</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="page">
+      <section class="card" aria-labelledby="login-title">
+        <div class="brand">
+          <img src="" alt="Sayfullo logo" class="logo" aria-hidden="true" />
+          <h1 id="login-title">Welcome back</h1>
+          <p class="lead">Sign in to your account to continue</p>
+        </div>
+
+        <form id="loginForm" class="form" novalidate>
+          <div class="field">
+            <label for="email">Email</label>
+            <input
+              id="email"
+              name="email"
+              type="email"
+              inputmode="email"
+              autocomplete="email"
+              required
+              placeholder="you@example.com"
+            />
+            <span class="error" aria-live="polite"></span>
+          </div>
+
+          <div class="field">
+            <label for="password">Password</label>
+            <div class="password-wrap">
+              <input
+                id="password"
+                name="password"
+                type="password"
+                autocomplete="current-password"
+                required
+                minlength="8"
+                placeholder="Your password"
+              />
+              <button
+                type="button"
+                class="toggle-pass"
+                aria-pressed="false"
+                aria-label="Show password"
+              >
+                Show
+              </button>
+            </div>
+            <span class="error" aria-live="polite"></span>
+          </div>
+
+          <div class="options">
+            <label class="checkbox">
+              <input type="checkbox" name="remember" /> Remember me
+            </label>
+            <a class="link" href="#">Forgot password?</a>
+          </div>
+
+          <button class="btn primary" type="submit">Sign in</button>
+
+          <div class="divider">or continue with</div>
+
+          <div class="social">
+            <button type="button" class="btn social google">
+              Sign in with Google
+            </button>
+            <button type="button" class="btn social github">
+              Sign in with GitHub
+            </button>
+          </div>
+
+          <p class="signup">New here? <a href="#">Create an account</a></p>
+        </form>
+      </section>
+      <footer class="attribution">
+        © <span id="year"></span> Sayfullo — Secure access
+      </footer>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
